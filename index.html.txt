@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Route Running Buses & Special Hiring</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Bus Route & Special Hire Services</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="routes.html">Bus Routes</a>
+        <a href="hire.html">Special Hiring</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Reliable Buses. Trusted Service.</h2>
+    <p>Daily route running buses and special hiring for trips, tours, weddings, and events.</p>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>🚌 Route Running</h3>
+        <p>Comfortable buses running on major routes every day.</p>
+    </div>
+    <div class="card">
+        <h3>🎉 Special Hiring</h3>
+        <p>Hire buses for weddings, school trips, office outings, and tours.</p>
+    </div>
+    <div class="card">
+        <h3>📍 Islandwide Service</h3>
+        <p>Serving towns and cities across Sri Lanka.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bus Route & Hiring Service | Sri Lanka</p>
+</footer>
+
+</body>
+</html>

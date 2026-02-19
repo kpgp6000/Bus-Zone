@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Special Hiring</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Special Bus Hiring</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="routes.html">Bus Routes</a>
+        <a href="hire.html">Special Hiring</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Hire a Bus for Any Occasion</h2>
+    <ul>
+        <li>Weddings</li>
+        <li>School Trips</li>
+        <li>Office Outings</li>
+        <li>Religious Trips</li>
+        <li>Tour Packages</li>
+    </ul>
+
+    <p>Luxury and normal buses available with experienced drivers.</p>
+</section>
+
+<footer>
+    <p>© 2026 Bus Route & Hiring Service</p>
+</footer>
+
+</body>
+</html>

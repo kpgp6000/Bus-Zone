@@ -1,0 +1,16 @@
+bus-route-hiring-website/
+│
+├── index.html
+├── routes.html
+├── hire.html
+├── contact.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── bus-placeholder.jpg
+│
+├── README.md
+└── .gitignore

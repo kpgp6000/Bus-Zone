@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bus Routes</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Route Running Buses</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="routes.html">Bus Routes</a>
+        <a href="hire.html">Special Hiring</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Available Routes</h2>
+
+    <table>
+        <tr>
+            <th>Route</th>
+            <th>Bus Type</th>
+            <th>Frequency</th>
+        </tr>
+        <tr>
+            <td>Colombo – Kandy</td>
+            <td>Luxury / Normal</td>
+            <td>Every Day</td>
+        </tr>
+        <tr>
+            <td>Colombo – Galle</td>
+            <td>Normal</td>
+            <td>Every Day</td>
+        </tr>
+        <tr>
+            <td>Colombo – Jaffna</td>
+            <td>Luxury</td>
+            <td>Night Service</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    <p>© 2026 Bus Route & Hiring Service</p>
+</footer>
+
+</body>
+</html>
